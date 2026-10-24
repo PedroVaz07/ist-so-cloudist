@@ -1,0 +1,4 @@
+*.o
+cloudIST
+*.zip
+.DS_Store
